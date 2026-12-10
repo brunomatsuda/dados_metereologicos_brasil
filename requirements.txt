@@ -3,3 +3,5 @@ pyarrow==23.0.1
 pyspark==4.1.2
 jupyter==1.1.1
 ipykernel==6.29.5
+dbt-core==1.12.8
+dbt-duckdb==1.11.1
