@@ -1,0 +1,11 @@
+config:
+  partial_parse: false
+
+projeto_clima:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      user: <user>
+      password: <password>
+      role
