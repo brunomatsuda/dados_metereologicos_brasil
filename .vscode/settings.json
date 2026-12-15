@@ -1,3 +1,4 @@
 {
-    "duckdb.defaultDatabase": "memory"
+    "duckdb.defaultDatabase": "banco.duckdb",
+    "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
 }

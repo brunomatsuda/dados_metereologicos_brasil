@@ -1,0 +1,3 @@
+SELECT *
+FROM tb_df
+LIMIT 100;
